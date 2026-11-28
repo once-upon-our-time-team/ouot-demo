@@ -1,2 +1,4 @@
-# once-upon-our-time
-Demo website for Once Upon Our Time.
+# Once Upon Our Time
+
+A one-page concept site for a robot-facilitated game for grandparents and grandchildren.
+
